@@ -63,7 +63,7 @@ const Register = () => {
 
               {success && <div className='alert alert-success'>Registration successful! You can now log in.</div> }
               {loading ? (
-                <button type='submit' className='btn btn-info d-block mx-auto'>Please wait...</button>
+                <button type='submit' className='btn btn-info d-block mx-auto' disabled>Please wait...</button>
               ) :(
                 <button type='submit' className='btn btn-info d-block mx-auto'>Register</button>
         
